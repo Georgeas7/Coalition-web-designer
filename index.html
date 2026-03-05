@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="CameraFuse - Premium camera gear. Shop the latest mirrorless cameras, lenses, and accessories from top brands.">
+    <title>CameraFuse | Alpha Pro X7 Mirrorless Camera</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- ===================== HEADER ===================== -->
+    <header id="site-header">
+        <div class="header-container">
+            <a href="#" id="logo" class="logo">
+                <span class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                        <circle cx="14" cy="14" r="12" stroke="url(#logo-grad)" stroke-width="2.5" />
+                        <circle cx="14" cy="14" r="6" fill="url(#logo-grad)" />
+                        <circle cx="14" cy="14" r="3" fill="#1a1a2e" />
+                        <defs>
+                            <linearGradient id="logo-grad" x1="0" y1="0" x2="28" y2="28">
+                                <stop stop-color="#d4a24e" />
+                                <stop offset="1" stop-color="#f0c97e" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </span>
+                <span class="logo-text">CAMERA<span class="logo-accent">Fuse</span></span>
+            </a>
+
+            <nav id="main-nav" class="main-nav">
+                <ul>
+                    <li><a href="#" class="nav-link">Shop</a></li>
+                    <li><a href="#" class="nav-link">Brands</a></li>
+                    <li><a href="#" class="nav-link">Accessories</a></li>
+                    <li><a href="#" class="nav-link">Blog</a></li>
+                    <li><a href="#" class="nav-link">Support</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="search-btn" class="icon-btn" aria-label="Search">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round">
+                        <circle cx="9" cy="9" r="7" />
+                        <path d="M15 15l4 4" />
+                    </svg>
+                </button>
+                <button id="account-btn" class="icon-btn" aria-label="Account">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round">
+                        <path d="M16 17v-1a4 4 0 00-8 0v1" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                </button>
+                <button id="cart-btn" class="icon-btn cart-btn" aria-label="Cart">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round">
+                        <path d="M6 2L3 6v12a2 2 0 002 2h10a2 2 0 002-2V6l-3-4z" />
+                        <path d="M3 6h14" />
+                        <path d="M14 10a4 4 0 01-8 0" />
+                    </svg>
+                    <span class="cart-count">2</span>
+                </button>
+                <button id="mobile-menu-btn" class="icon-btn mobile-menu-btn" aria-label="Menu">
+                    <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round">
+                        <path d="M3 6h18M3 12h18M3 18h18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ===================== BREADCRUMB ===================== -->
+        <div class="breadcrumb-bar">
+            <div class="container">
+                <nav id="breadcrumb" aria-label="Breadcrumb">
+                    <ol>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Cameras</a></li>
+                        <li><a href="#">Mirrorless</a></li>
+                        <li aria-current="page">Alpha Pro X7</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <!-- ===================== PRODUCT SECTION ===================== -->
+        <section id="product-section" class="product-section">
+            <div class="container product-grid">
+                <!-- Product Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image-wrapper" id="main-image-wrapper">
+                        <img src="images/camera-main.png" alt="Alpha Pro X7 Mirrorless Camera - Front View"
+                            id="main-product-image" class="main-product-image">
+                        <span class="badge-new">NEW</span>
+                    </div>
+                    <div class="thumbnail-strip" id="thumbnail-strip">
+                        <button class="thumbnail active" data-image="images/camera-main.png" aria-label="Front view">
+                            <img src="images/camera-main.png" alt="Front view">
+                        </button>
+                        <button class="thumbnail" data-image="images/camera-back.png" aria-label="Back view">
+                            <img src="images/camera-back.png" alt="Back view">
+                        </button>
+                        <button class="thumbnail" data-image="images/camera-top.png" aria-label="Top view">
+                            <img src="images/camera-top.png" alt="Top view">
+                        </button>
+                        <button class="thumbnail" data-image="images/camera-body-lens.png" aria-label="Body and lens">
+                            <img src="images/camera-body-lens.png" alt="Body and lens">
+                        </button>
+                        <button class="thumbnail" data-image="images/camera-handheld.png" aria-label="Handheld view">
+                            <img src="images/camera-handheld.png" alt="Handheld">
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info">
+                    <div class="product-badges">
+                        <span class="badge badge-instock">In Stock</span>
+                        <span class="badge badge-bestseller">Best Seller</span>
+                    </div>
+
+                    <h1 id="product-title" class="product-title">Alpha Pro X7<br><span
+                            class="product-subtitle">Mirrorless Camera</span></h1>
+
+                    <div class="product-rating" id="product-rating">
+                        <div class="stars">
+                            <svg class="star filled" width="18" height="18" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                            </svg>
+                            <svg class="star filled" width="18" height="18" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                            </svg>
+                            <svg class="star filled" width="18" height="18" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                            </svg>
+                            <svg class="star filled" width="18" height="18" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                            </svg>
+                            <svg class="star half" width="18" height="18" viewBox="0 0 24 24">
+                                <defs>
+                                    <linearGradient id="half">
+                                        <stop offset="50%" stop-color="#d4a24e" />
+                                        <stop offset="50%" stop-color="#555" />
+                                    </linearGradient>
+                                </defs>
+                                <path fill="url(#half)"
+                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                            </svg>
+                        </div>
+                        <span class="rating-value">4.9</span>
+                        <span class="rating-count">128 Reviews</span>
+                    </div>
+
+                    <div class="product-price-block">
+                        <span class="price-current" id="product-price">$3,899.00</span>
+                        <span class="price-original">$4,299.00</span>
+                        <span class="price-save">Save $400</span>
+                    </div>
+
+                    <p class="product-description" id="product-description">
+                        Experience the power of 8K video, 45MP resolution, and high-speed shooting with the Alpha Pro
+                        X7.
+                        Perfect for professionals, featuring Dual Pixel CMOS AF II, up to 20 fps continuous shooting,
+                        and advanced image stabilization for stunning photos and video in any condition.
+                        This camera redefines what's possible in mirrorless imaging technology with its revolutionary
+                        sensor design.
+                    </p>
+
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label class="option-label">Kit Option</label>
+                            <div class="option-buttons" id="kit-options">
+                                <button class="option-btn active">Body Only</button>
+                                <button class="option-btn">With 24-70mm f/2.8</button>
+                                <button class="option-btn">With 50mm f/1.4</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="add-to-cart-section">
+                        <div class="quantity-selector" id="quantity-selector">
+                            <button class="qty-btn minus" id="qty-minus" aria-label="Decrease quantity">−</button>
+                            <input type="number" value="1" min="1" max="10" id="qty-input" class="qty-input"
+                                aria-label="Quantity">
+                            <button class="qty-btn plus" id="qty-plus" aria-label="Increase quantity">+</button>
+                        </div>
+                        <button id="add-to-cart" class="btn-add-to-cart">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round">
+                                <path d="M6 2L3 6v12a2 2 0 002 2h10a2 2 0 002-2V6l-3-4z" />
+                                <path d="M3 6h14" />
+                                <path d="M14 10a4 4 0 01-8 0" />
+                            </svg>
+                            Add to Cart
+                        </button>
+                        <button id="wishlist-btn" class="btn-wishlist" aria-label="Add to wishlist">
+                            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="trust-badges">
+                        <div class="trust-item">
+                            <svg width="20" height="20" fill="none" stroke="#d4a24e" stroke-width="2">
+                                <path d="M5 12l5 5L20 7" />
+                            </svg>
+                            <span>Free Shipping</span>
+                        </div>
+                        <div class="trust-item">
+                            <svg width="20" height="20" fill="none" stroke="#d4a24e" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                            <span>2 Year Warranty</span>
+                        </div>
+                        <div class="trust-item">
+                            <svg width="20" height="20" fill="none" stroke="#d4a24e" stroke-width="2">
+                                <path d="M23 12a11 11 0 11-22 0 11 11 0 0122 0z" />
+                                <path d="M12 6v6l4 2" />
+                            </svg>
+                            <span>30-Day Returns</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== TABS SECTION ===================== -->
+        <section id="info-tabs-section" class="info-tabs-section">
+            <div class="container">
+                <div class="tabs-header" id="tabs-header">
+                    <button class="tab-btn active" data-tab="overview">Overview</button>
+                    <button class="tab-btn" data-tab="specs">Specifications</button>
+                    <button class="tab-btn" data-tab="reviews">Customer Reviews</button>
+                    <button class="tab-btn" data-tab="shipping">Shipping & Warranty</button>
+                </div>
+
+                <div class="tabs-content">
+                    <!-- Overview Tab -->
+                    <div class="tab-panel active" id="tab-overview">
+                        <div class="overview-grid">
+                            <div class="overview-feature">
+                                <div class="feature-icon">
+                                    <svg width="32" height="32" fill="none" stroke="#d4a24e" stroke-width="1.5">
+                                        <rect x="4" y="4" width="24" height="18" rx="3" />
+                                        <circle cx="16" cy="13" r="5" />
+                                        <circle cx="16" cy="13" r="2" />
+                                        <circle cx="24" cy="8" r="1.5" fill="#d4a24e" />
+                                    </svg>
+                                </div>
+                                <h3>45MP Full-Frame Sensor</h3>
+                                <p>Capture every detail with the highest resolution in its class, delivering
+                                    breathtaking clarity and color accuracy.</p>
+                            </div>
+                            <div class="overview-feature">
+                                <div class="feature-icon">
+                                    <svg width="32" height="32" fill="none" stroke="#d4a24e" stroke-width="1.5">
+                                        <polygon points="5,3 19,12 5,21" />
+                                        <polygon points="14,3 28,12 14,21" />
+                                    </svg>
+                                </div>
+                                <h3>8K Video Recording</h3>
+                                <p>Record stunning 8K RAW video at 30fps or 4K at 120fps for incredible cinematic
+                                    slow-motion footage.</p>
+                            </div>
+                            <div class="overview-feature">
+                                <div class="feature-icon">
+                                    <svg width="32" height="32" fill="none" stroke="#d4a24e" stroke-width="1.5">
+                                        <circle cx="16" cy="16" r="12" />
+                                        <path d="M16 8v8l5 5" />
+                                    </svg>
+                                </div>
+                                <h3>20 FPS Burst Mode</h3>
+                                <p>Never miss a moment with lightning-fast 20fps continuous shooting and advanced
+                                    AI-powered autofocus tracking.</p>
+                            </div>
+                            <div class="overview-feature">
+                                <div class="feature-icon">
+                                    <svg width="32" height="32" fill="none" stroke="#d4a24e" stroke-width="1.5">
+                                        <path d="M4 16h6l3-10 4 20 3-10h6" />
+                                    </svg>
+                                </div>
+                                <h3>5-Axis Stabilization</h3>
+                                <p>Advanced in-body image stabilization provides up to 8 stops of compensation for sharp
+                                    handheld shots.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Specs Tab -->
+                    <div class="tab-panel" id="tab-specs">
+                        <div class="specs-table-wrapper">
+                            <table class="specs-table">
+                                <tbody>
+                                    <tr>
+                                        <td class="spec-label">Sensor</td>
+                                        <td>45MP Full-Frame CMOS</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">ISO Range</td>
+                                        <td>100 - 51,200 (expandable to 204,800)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">Autofocus</td>
+                                        <td>Dual Pixel CMOS AF II, 1053 points</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">Continuous Shooting</td>
+                                        <td>Up to 20 fps (electronic shutter)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">Video</td>
+                                        <td>8K RAW 30fps, 4K 120fps, Full HD 240fps</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">Stabilization</td>
+                                        <td>5-axis IBIS, up to 8 stops</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">Display</td>
+                                        <td>3.2" Vari-angle Touchscreen LCD</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">Viewfinder</td>
+                                        <td>0.5" OLED EVF, 5.76M dots</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">Storage</td>
+                                        <td>Dual CFexpress Type B + SD UHS-II</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">Battery Life</td>
+                                        <td>~520 shots (LCD), ~430 shots (EVF)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">Weight</td>
+                                        <td>738g (body only)</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="spec-label">Dimensions</td>
+                                        <td>138.5 x 97.5 x 88.0 mm</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Reviews Tab -->
+                    <div class="tab-panel" id="tab-reviews">
+                        <div class="reviews-layout">
+                            <div class="reviews-summary">
+                                <div class="rating-big">
+                                    <span class="rating-number">4.9</span>
+                                    <div class="rating-stars-big">
+                                        <div class="stars">
+                                            <svg class="star filled" width="20" height="20" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="20" height="20" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="20" height="20" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="20" height="20" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="20" height="20" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                        </div>
+                                        <span>128 Reviews</span>
+                                    </div>
+                                </div>
+                                <div class="rating-bars">
+                                    <div class="bar-row"><span>5★</span>
+                                        <div class="bar">
+                                            <div class="bar-fill" style="width: 85%"></div>
+                                        </div><span>109</span>
+                                    </div>
+                                    <div class="bar-row"><span>4★</span>
+                                        <div class="bar">
+                                            <div class="bar-fill" style="width: 10%"></div>
+                                        </div><span>12</span>
+                                    </div>
+                                    <div class="bar-row"><span>3★</span>
+                                        <div class="bar">
+                                            <div class="bar-fill" style="width: 3%"></div>
+                                        </div><span>4</span>
+                                    </div>
+                                    <div class="bar-row"><span>2★</span>
+                                        <div class="bar">
+                                            <div class="bar-fill" style="width: 1.5%"></div>
+                                        </div><span>2</span>
+                                    </div>
+                                    <div class="bar-row"><span>1★</span>
+                                        <div class="bar">
+                                            <div class="bar-fill" style="width: 0.8%"></div>
+                                        </div><span>1</span>
+                                    </div>
+                                </div>
+                                <button class="btn-write-review" id="write-review-btn">Write a Review</button>
+                            </div>
+
+                            <div class="reviews-list" id="reviews-list">
+                                <div class="review-card">
+                                    <div class="review-header">
+                                        <div class="reviewer-avatar"
+                                            style="background: linear-gradient(135deg, #d4a24e, #8b6914);">MR</div>
+                                        <div>
+                                            <strong class="reviewer-name">Marco R.</strong>
+                                            <span class="review-date">Feb 20, 2026</span>
+                                        </div>
+                                        <div class="review-stars">
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h4 class="review-title">Absolutely stunning image quality!</h4>
+                                    <p class="review-text">The 8K video capability is a game-changer. I've been shooting
+                                        professional wildlife photography for over 15 years, and this camera has
+                                        completely transformed my workflow. The autofocus tracking is incredibly
+                                        accurate even in low light conditions.</p>
+                                    <div class="review-helpful">
+                                        <span class="verified">✓ Verified Purchase</span>
+                                        <button class="helpful-btn">👍 Helpful (24)</button>
+                                    </div>
+                                </div>
+
+                                <div class="review-card">
+                                    <div class="review-header">
+                                        <div class="reviewer-avatar"
+                                            style="background: linear-gradient(135deg, #4e8dd4, #143e8b);">SJ</div>
+                                        <div>
+                                            <strong class="reviewer-name">Sarah J.</strong>
+                                            <span class="review-date">Feb 14, 2026</span>
+                                        </div>
+                                        <div class="review-stars">
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h4 class="review-title">Best camera I've ever owned</h4>
+                                    <p class="review-text">Upgraded from the X5 and the difference is night and day. The
+                                        new sensor delivers incredible dynamic range and the IBIS system makes handheld
+                                        shooting a breeze. Battery life could be better but overall it's a phenomenal
+                                        camera.</p>
+                                    <div class="review-helpful">
+                                        <span class="verified">✓ Verified Purchase</span>
+                                        <button class="helpful-btn">👍 Helpful (18)</button>
+                                    </div>
+                                </div>
+
+                                <div class="review-card">
+                                    <div class="review-header">
+                                        <div class="reviewer-avatar"
+                                            style="background: linear-gradient(135deg, #d44e8d, #8b1458);">AK</div>
+                                        <div>
+                                            <strong class="reviewer-name">Alex K.</strong>
+                                            <span class="review-date">Jan 28, 2026</span>
+                                        </div>
+                                        <div class="review-stars">
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star filled" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                            <svg class="star" width="14" height="14" viewBox="0 0 24 24">
+                                                <path
+                                                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z" />
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h4 class="review-title">Professional grade at a fair price</h4>
+                                    <p class="review-text">There are premium camera gear options that cost twice as much
+                                        but don't deliver half the performance. The Dual Pixel CMOS AF II is remarkably
+                                        fast and the eye-tracking is superb for portrait work. Highly recommended for
+                                        both stills and video.</p>
+                                    <div class="review-helpful">
+                                        <span class="verified">✓ Verified Purchase</span>
+                                        <button class="helpful-btn">👍 Helpful (11)</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shipping & Warranty Tab -->
+                    <div class="tab-panel" id="tab-shipping">
+                        <div class="shipping-grid">
+                            <div class="shipping-card">
+                                <div class="shipping-icon">
+                                    <svg width="40" height="40" fill="none" stroke="#d4a24e" stroke-width="1.5">
+                                        <rect x="2" y="12" width="28" height="18" rx="2" />
+                                        <path d="M30 18h6l4 6v6h-10" />
+                                        <circle cx="10" cy="32" r="3" />
+                                        <circle cx="34" cy="32" r="3" />
+                                        <path d="M13 32h17" />
+                                    </svg>
+                                </div>
+                                <h3>Free Standard Shipping</h3>
+                                <p>Complimentary shipping on all orders over $99. Standard delivery takes 3-5 business
+                                    days. Expedited and overnight options available at checkout.</p>
+                                <ul class="shipping-details">
+                                    <li>Standard: 3-5 business days (Free)</li>
+                                    <li>Express: 1-2 business days ($19.99)</li>
+                                    <li>Overnight: Next business day ($39.99)</li>
+                                </ul>
+                            </div>
+                            <div class="shipping-card">
+                                <div class="shipping-icon">
+                                    <svg width="40" height="40" fill="none" stroke="#d4a24e" stroke-width="1.5">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"
+                                            transform="translate(8,6)" />
+                                    </svg>
+                                </div>
+                                <h3>2-Year Manufacturer Warranty</h3>
+                                <p>Every camera comes with a full 2-year manufacturer warranty covering defects in
+                                    materials and workmanship. Extended warranty options available.</p>
+                                <ul class="shipping-details">
+                                    <li>Standard: 2 years included</li>
+                                    <li>Extended: Up to 5 years ($199)</li>
+                                    <li>Accidental damage protection ($149/yr)</li>
+                                </ul>
+                            </div>
+                            <div class="shipping-card">
+                                <div class="shipping-icon">
+                                    <svg width="40" height="40" fill="none" stroke="#d4a24e" stroke-width="1.5">
+                                        <path d="M1 1h6l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"
+                                            transform="translate(8,8)" />
+                                    </svg>
+                                </div>
+                                <h3>30-Day Return Policy</h3>
+                                <p>Not satisfied? Return within 30 days for a full refund. Items must be in original
+                                    condition with all packaging and accessories included.</p>
+                                <ul class="shipping-details">
+                                    <li>Full refund within 30 days</li>
+                                    <li>Free return shipping label provided</li>
+                                    <li>Refund processed in 5-7 business days</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== NEWSLETTER ===================== -->
+        <section id="newsletter-section" class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-card">
+                    <div class="newsletter-glow"></div>
+                    <div class="newsletter-content">
+                        <div class="newsletter-text">
+                            <h2>Join Our Newsletter</h2>
+                            <p>Subscribe for exclusive camera gear news, special offers, and expert photography tips
+                                delivered straight to your inbox.</p>
+                        </div>
+                        <form class="newsletter-form" id="newsletter-form">
+                            <div class="input-group">
+                                <input type="email" id="newsletter-email" placeholder="Enter your email address"
+                                    required aria-label="Email address">
+                                <button type="submit" id="subscribe-btn" class="btn-subscribe">Subscribe</button>
+                            </div>
+                            <p class="newsletter-disclaimer">By subscribing, you agree to our Privacy Policy. You can
+                                unsubscribe at any time.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer id="site-footer" class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <span class="logo-icon">
+                            <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                                <circle cx="14" cy="14" r="12" stroke="url(#logo-grad2)" stroke-width="2.5" />
+                                <circle cx="14" cy="14" r="6" fill="url(#logo-grad2)" />
+                                <circle cx="14" cy="14" r="3" fill="#0d0d14" />
+                                <defs>
+                                    <linearGradient id="logo-grad2" x1="0" y1="0" x2="28" y2="28">
+                                        <stop stop-color="#d4a24e" />
+                                        <stop offset="1" stop-color="#f0c97e" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </span>
+                        <span class="logo-text">CAMERA<span class="logo-accent">Fuse</span></span>
+                    </a>
+                    <p class="footer-tagline">Your trusted partner for premium photography equipment since 2015.</p>
+                    <div class="social-links" id="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="5" />
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z" />
+                                <polygon points="9.75,15.02 15.5,11.75 9.75,8.48" fill="#0d0d14" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Cameras</a></li>
+                        <li><a href="#">Lenses</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Drones</a></li>
+                        <li><a href="#">Lighting</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Order Tracking</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Support Center</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 CameraFuse. All rights reserved.</p>
+                <div class="payment-icons">
+                    <span class="payment-badge">VISA</span>
+                    <span class="payment-badge">MC</span>
+                    <span class="payment-badge">AMEX</span>
+                    <span class="payment-badge">PP</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <path d="M6 12l6-6 6 6" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
